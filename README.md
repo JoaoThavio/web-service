@@ -15,7 +15,8 @@ Conta com autenticação, armazenamento de histórico e interface intuitiva.
 ### Página Inicial
 ![Página Inicial](static/assets/tela-inicial.png)
 
-### Página do Chat
+---
+### Página do Cadastro
 ![Página do Chat](static/assets/cadastro-pessoa.png)
 
 ## Funcionalidades
