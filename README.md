@@ -1,4 +1,5 @@
-# Web Chat
+# Web Service
+
 
 Um sistema de chat online desenvolvido com **Python (Flask)** e **JavaScript**, permitindo comunicação em tempo real entre usuários.  
 Conta com autenticação, armazenamento de histórico e interface intuitiva.
